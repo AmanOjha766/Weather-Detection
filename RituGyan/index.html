@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritu Gyan - Smart Weather</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>🌤️ Ritu Gyan</h1>
+      <button id="themeBtn" title="Toggle theme">🌙</button>
+    </header>
+
+    <p class="tagline">Your smart weather guide</p>
+
+    <div class="search-box">
+      <input type="text" id="city" placeholder="Enter city name..." />
+      <button id="getWeather">Get Weather</button>
+    </div>
+
+    <div id="weatherCard" class="card hidden">
+      <div class="top">
+        <h2 id="cityName"></h2>
+        <img id="flag" width="40" alt="Country flag">
+      </div>
+
+      <div class="temp" id="temp"></div>
+      <div class="desc" id="desc"></div>
+      <div class="info">
+        <p>Feels like: <span id="feels"></span>°C</p>
+        <p>Humidity: <span id="humidity"></span>%</p>
+        <p>Wind: <span id="wind"></span> m/s</p>
+      </div>
+
+      <div id="forecast" class="forecast"></div>
+      <div id="advice" class="advice"></div>
+    </div>
+
+    <footer>
+      <small>Powered by OpenWeatherMap • Made by Aman Ojha</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

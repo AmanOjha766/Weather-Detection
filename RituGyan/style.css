@@ -1,0 +1,110 @@
+:root {
+  --bg: #0f1724;
+  --card: #182335;
+  --accent: #ffd166;
+  --text: #e7eef6;
+  --muted: #a0aab6;
+}
+body.light {
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --text: #111;
+  --muted: #555;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.4s, color 0.4s;
+}
+.container {
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#themeBtn {
+  background: var(--accent);
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.tagline {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+.search-box {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+.search-box button {
+  background: var(--accent);
+  color: #222;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.card {
+  background: var(--card);
+  margin-top: 20px;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.4s ease;
+}
+.hidden { display: none; }
+.temp { font-size: 40px; font-weight: bold; margin: 6px 0; }
+.desc { text-transform: capitalize; color: var(--accent); }
+.info p { margin: 4px 0; color: var(--muted); }
+.top { display: flex; justify-content: center; align-items: center; gap: 8px; }
+.forecast {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+.forecast-item {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  padding: 6px;
+  width: 80px;
+}
+.advice {
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+footer {
+  margin-top: 18px;
+  font-size: 12px;
+  color: var(--muted);
+}
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(8px);}
+  to {opacity: 1; transform: translateY(0);}
+}
